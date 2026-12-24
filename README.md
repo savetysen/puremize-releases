@@ -1,74 +1,60 @@
-<div align="center">
-
 # Puremize
-
-**Lightweight, Anti-Cheat Safe Windows System Optimizer & Game Launcher**
 
 [![Latest Release](https://img.shields.io/github/v/release/savetysen/puremize-releases?style=for-the-badge&color=a855f7)](https://github.com/savetysen/puremize-releases/releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(x64)-0078D6?style=for-the-badge&logo=windows)](https://github.com/savetysen/puremize-releases/releases/latest)
 [![License](https://img.shields.io/badge/Distribution-Freeware-22c55e?style=for-the-badge)](#)
 
-*Built with Rust & Tauri for ultra-low RAM usage, zero background bloat, and safe hardware-aware PC tuning.*
+A lightweight Windows 10/11 optimizer and game launcher built with Rust & Tauri.
 
-[Download Latest (v1.3.0)](https://github.com/savetysen/puremize-releases/releases/latest) • [Changelog](https://github.com/savetysen/puremize-releases/releases)
+I built Puremize because most Windows optimizers either bloat your system with background services, blindly break things like Riot Vanguard or laptop thermals, or eat way too much RAM just sitting open. Everything here runs **100% offline** with zero telemetry.
 
-</div>
-
----
-
-## Overview
-
-**Puremize** is a minimalist, high-efficiency Windows optimization utility designed for gamers, laptops, and everyday power users. Unlike generic tweaking scripts that blindly apply risky registry edits, Puremize analyzes your actual hardware, installed games, and workflow **100% offline**—applying only what is safe and effective for your specific machine.
-
-## Key Features
-
-### Smart Optimization
-* **100% Offline Behavioral & Hardware Profiling:** Detects Laptop vs. Desktop, RAM capacity, GPU vendor, active Anti-Cheat services (e.g., Riot Vanguard), Steam playtime, and developer/creator tools in under a second—with zero background daemons.
-* **Transparent Safety Guards:** Automatically skips heat-heavy tweaks on laptops and avoids breaking Riot Vanguard, Bluetooth devices, or work tools, clearly explaining why each item was skipped.
-* **Smart Power Plan Generator:** Evaluates your setup and automatically generates & activates a tailored `Puremize Smart` Windows power plan balancing responsiveness and thermals.
-* **Automatic Restore Point:** Built-in one-click System Restore Point creation before applying changes so you can roll back anytime.
-
-### Game Library & Pre-Launch Booster
-* **Auto Steam Scan & Custom `.exe` Support:** Manage and launch all your games from one clean interface.
-* **Pre-Launch Optimizations:** Automatically applies safe boosts when launching a game (0.5ms System Timer, NVIDIA `.nip` competitive profile, DNS flush, temporary Wallpaper Engine pause) and restores everything when you exit.
-* **Auto Pre-Launch Sync:** Smart Optimization automatically configures the safest pre-launch switches for your hardware.
-
-### System & Hardware Tools
-* **Real-Time Dashboard:** Monitor CPU, RAM, Disk, Network, and GPU usage & thermals (with built-in Stuck-Sensor Guard for laptops).
-* **NVIDIA & System Driver Manager:** Fetch official WHQL Game Ready drivers (up to the last 15 versions) and check Windows Update driver status.
-* **Network & DNS Switcher:** Benchmark DNS latency, switch DNS providers, and run one-click network repairs.
-* **Debloater & Startup Manager:** Clean up unwanted pre-installed apps, junk files, and startup bloat.
-* **Discord Rich Presence:** Optional live status display on your Discord profile.
+👉 **[Download Latest Release (v1.3.0)](https://github.com/savetysen/puremize-releases/releases/latest)**
 
 ---
 
-## Safety & Performance First
+## What it does
 
-* **100% Anti-Cheat Safe:** Puremize does **not** bundle any vulnerable kernel drivers (no WinRing0) and respects Riot Vanguard, Easy Anti-Cheat, and BattlEye.
-* **Zero Background Overhead:** No telemetry, no cloud tracking, and no idle background services. Minimizing Puremize automatically pauses UI polling and trims working-set memory.
-* **Modern Dark Glass UI:** Clean, distraction-free interface supporting Dark, Glass, and Light themes with bilingual (EN/TH) support.
+- **Smart Optimization:** Scans your hardware (laptop vs. desktop, GPU, RAM), installed Steam games, and active anti-cheats locally. It automatically skips tweaks that would overheat laptops or break Riot Vanguard, and tells you why.
+- **Custom Power Plans:** Generates and switches to a `Puremize Smart` power plan based on your machine so you don't have to mess with `powercfg` manually.
+- **Game Library & Pre-Launch Boost:** Auto-scans Steam games (or add any `.exe`). Applies temporary boosts when you launch a game (0.5ms timer, NVIDIA `.nip` profile, DNS flush, pause Wallpaper Engine) and reverts them when you close it.
+- **System Tools:** Real-time hardware monitor, NVIDIA WHQL driver fetcher (last 15 versions), DNS ping benchmark/switcher, debloater, and startup manager.
+- **Restore Points:** Creates a Windows System Restore Point before touching anything, so you can always roll back.
+- **Discord RPC:** Optional status display on Discord.
 
----
+## Why it's safe & lightweight
 
-## Download & Installation
+- **No kernel drivers:** Doesn't bundle WinRing0 or any vulnerable drivers. Safe to use alongside Riot Vanguard, EAC, and BattlEye.
+- **Low RAM footprint:** Built with Tauri/Rust. Pauses polling and trims working-set memory automatically when minimized.
+- **No background bloat:** Doesn't install hidden services or track your data.
 
-1. Go to the **[Latest Release](https://github.com/savetysen/puremize-releases/releases/latest)** page.
-2. Download `Puremize_1.3.0_x64-setup.exe`.
-3. Run the installer and launch **Puremize** (Administrator privileges are requested automatically to apply system optimizations).
-4. *(Recommended)* Open the **Performance** tab and click **Smart Optimize** for a safe, one-click setup tailored to your PC.
+## Tested On
 
-> **Auto-Updater:** Puremize checks for new releases silently on startup and lets you update directly inside the app.
+Puremize is primarily developed and daily-driven on:
+- **Laptop:** MSI Cyborg 15 A13V
+- **CPU:** 13th Gen Intel Core i7-13620H
+- **GPU:** NVIDIA GeForce RTX 4060 Laptop GPU (8GB, 45W TGP) + Intel UHD Graphics
+- **RAM:** 16GB DDR5
+- **Storage:** 512GB NVMe SSD (Micron 2400E)
+- **OS:** Windows 11 Pro (Tiny11 + SynergyOS)
 
----
+> **Note on performance:** Results will vary depending on your specific PC or laptop hardware, thermal headroom, and current Windows setup (stock Windows vs. custom/debloated builds like Tiny11/SynergyOS). Some tweaks may give a noticeable boost on one machine while making little difference on another—that's why Smart Optimization and System Restore Points are built in.
 
-## System Requirements
+> **Note on performance:** Results will vary depending on your specific PC or laptop hardware, thermal headroom, and current Windows state. Some tweaks may give a noticeable boost on one setup while making little difference on another—that's why Smart Optimization and System Restore Points are built in.
 
-* **OS:** Windows 10 or Windows 11 (64-bit)
-* **Runtime:** Microsoft Edge WebView2 Runtime (pre-installed on Windows 11 and modern Windows 10)
-* **Privileges:** Administrator access (required for power plans, registry tweaks, and restore points)
+## Install
 
----
+1. Grab `Puremize_1.3.0_x64-setup.exe` from the [Releases](https://github.com/savetysen/puremize-releases/releases/latest) page.
+2. Run the installer and open Puremize (it will ask for Admin rights to apply system tweaks).
+3. Head to **Performance** and hit **Smart Optimize** if you want a quick, safe baseline setup.
 
-## Disclaimer
+*Note: Puremize has a built-in auto-updater, so you won't need to manually re-download future releases.*
 
-This repository hosts official compiled releases and auto-updater manifests for Puremize. Always create a System Restore Point (enabled by default in Smart Optimize) before modifying system settings.
+## Requirements
+
+- Windows 10 / 11 (64-bit)
+- Microsoft Edge WebView2 (already pre-installed on Windows 11 and most Windows 10 builds)
+- Administrator privileges
+
+## Notes
+
+This repo only hosts the compiled releases and auto-updater files for Puremize. Always keep System Restore Point enabled before applying tweaks.
