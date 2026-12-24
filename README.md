@@ -39,8 +39,6 @@ Puremize is primarily developed and daily-driven on:
 
 > **Note on performance:** Results will vary depending on your specific PC or laptop hardware, thermal headroom, and current Windows setup (stock Windows vs. custom/debloated builds like Tiny11/SynergyOS). Some tweaks may give a noticeable boost on one machine while making little difference on another—that's why Smart Optimization and System Restore Points are built in.
 
-> **Note on performance:** Results will vary depending on your specific PC or laptop hardware, thermal headroom, and current Windows state. Some tweaks may give a noticeable boost on one setup while making little difference on another—that's why Smart Optimization and System Restore Points are built in.
-
 ## Install
 
 1. Grab `Puremize_1.3.0_x64-setup.exe` from the [Releases](https://github.com/savetysen/puremize-releases/releases/latest) page.
