@@ -8,8 +8,6 @@ A lightweight, **open-source** Windows optimizer and game launcher built with Ru
 
 I built Puremize because most Windows optimizers are closed-source black boxes that bloat your system with background services, blindly break things like Riot Vanguard or laptop thermals, or eat way too much RAM just sitting open. Puremize is transparent, runs **100% offline**, and has zero telemetry.
 
-👉 **[Download Latest Release (v1.3.0)](https://github.com/savetysen/puremize-releases/releases/latest)**
-
 ---
 
 ## What it does
