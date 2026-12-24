@@ -39,7 +39,7 @@ Puremize is primarily developed and daily-driven on:
 
 ## Install
 
-1. Grab `Puremize_1.3.0_x64-setup.exe` from the [Releases](https://github.com/savetysen/puremize-releases/releases/latest) page.
+1. Grab `Puremize_1.4.0_x64-setup.exe` from the [Releases](https://github.com/savetysen/puremize-releases/releases/latest) page.
 2. Run the installer and open Puremize (it will ask for Admin rights to apply system tweaks).
 3. Head to **Performance** and hit **Smart Optimize** if you want a quick, safe baseline setup.
 
