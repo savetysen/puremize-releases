@@ -2,11 +2,11 @@
 
 [![Latest Release](https://img.shields.io/github/v/release/savetysen/puremize-releases?style=for-the-badge&color=a855f7)](https://github.com/savetysen/puremize-releases/releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(x64)-0078D6?style=for-the-badge&logo=windows)](https://github.com/savetysen/puremize-releases/releases/latest)
-[![License](https://img.shields.io/badge/Distribution-Freeware-22c55e?style=for-the-badge)](#)
+[![Open Source](https://img.shields.io/badge/Open%20Source-100%25-22c55e?style=for-the-badge)](#)
 
-A lightweight Windows 10/11 optimizer and game launcher built with Rust & Tauri.
+A lightweight, **open-source** Windows optimizer and game launcher built with Rust & Tauri.
 
-I built Puremize because most Windows optimizers either bloat your system with background services, blindly break things like Riot Vanguard or laptop thermals, or eat way too much RAM just sitting open. Everything here runs **100% offline** with zero telemetry.
+I built Puremize because most Windows optimizers are closed-source black boxes that bloat your system with background services, blindly break things like Riot Vanguard or laptop thermals, or eat way too much RAM just sitting open. Puremize is transparent, runs **100% offline**, and has zero telemetry.
 
 👉 **[Download Latest Release (v1.3.0)](https://github.com/savetysen/puremize-releases/releases/latest)**
 
