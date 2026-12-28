@@ -2,7 +2,6 @@
 
 [![Latest Release](https://img.shields.io/github/v/release/savetysen/puremize-releases?style=for-the-badge&color=a855f7)](https://github.com/savetysen/puremize-releases/releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(x64)-0078D6?style=for-the-badge&logo=windows)](https://github.com/savetysen/puremize-releases/releases/latest)
-[![Open Source](https://img.shields.io/badge/Open%20Source-100%25-22c55e?style=for-the-badge)](#)
 
 A lightweight, **open-source** Windows optimizer and game launcher built with Rust & Tauri.
 
