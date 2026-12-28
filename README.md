@@ -36,21 +36,3 @@ Puremize is primarily developed and daily-driven on:
 - **OS:** Windows 11 Pro (Tiny11 + SynergyOS)
 
 > **Note on performance:** Results will vary depending on your specific PC or laptop hardware, thermal headroom, and current Windows setup (stock Windows vs. custom/debloated builds like Tiny11/SynergyOS). Some tweaks may give a noticeable boost on one machine while making little difference on another—that's why Smart Optimization and System Restore Points are built in.
-
-## Install
-
-1. Grab `Puremize_1.4.0_x64-setup.exe` from the [Releases](https://github.com/savetysen/puremize-releases/releases/latest) page.
-2. Run the installer and open Puremize (it will ask for Admin rights to apply system tweaks).
-3. Head to **Performance** and hit **Smart Optimize** if you want a quick, safe baseline setup.
-
-*Note: Puremize has a built-in auto-updater, so you won't need to manually re-download future releases.*
-
-## Requirements
-
-- Windows 10 / 11 (64-bit)
-- Microsoft Edge WebView2 (already pre-installed on Windows 11 and most Windows 10 builds)
-- Administrator privileges
-
-## Notes
-
-This repo only hosts the compiled releases and auto-updater files for Puremize. Always keep System Restore Point enabled before applying tweaks.
